@@ -1,0 +1,17 @@
+<h1>Products</h1>
+
+<%# Ruby link tag%>
+<%= link_to "New Product", new_product_path if authenticated? %>
+
+<%# loop fetches each item in database %>
+<div id="products">
+  <% @products.each do |product| %>
+    <div>
+      
+      <%# Display record .name from product loop%>
+      <%= link_to product.name, product %>
+    </div>
+  <% end %>
+</div>
+
+
