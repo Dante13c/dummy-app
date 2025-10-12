@@ -23,12 +23,15 @@
   </head>
 
   <body>
+      
+    <%# Simple navigation bar %>
     <nav>
       <%= link_to "Home", root_path %>
       <%= link_to "Login", new_session_path unless authenticated? %>
       <%= button_to "Log out", session_path, method: :delete if authenticated? %>
     </nav>
-
+    
+    <%# Main Layout at Home#Index %>
     <main>
       <%= yield %>    
     </main>

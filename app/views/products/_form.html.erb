@@ -1,15 +1,19 @@
 <%# Reusable form between creating new items or updating existing%>
 <%= form_with model: product do |form| %>
+  
+  <%# Get user input :name %>
   <div>
     <%= form.label :name %>
     <%= form.text_field :name %>
   </div>
-  
+
+  <%# Get user input :Description %>
   <div>
     <%= form.label :description, style: "display: block" %>
     <%= form.rich_textarea :description %>
   </div>
 
+  <%# Option for attachement @ type: image/* --all %>
   <div>
     <%= form.label :featured_image, style: "display: block" %>
     <%= form.file_field :featured_image, accept: "image/*" %>
